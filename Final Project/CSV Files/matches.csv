@@ -1,0 +1,56 @@
+﻿match_id;competition_name;stadium_name;home_team;away_team;match_date;attendance;home_goals;away_goals
+1;Premier League;Old Trafford;Manchester United;Liverpool FC;2024-09-01;73900;0;3
+2;Premier League;Emirates Stadium;Arsenal FC;Liverpool FC;2024-10-27;60250;2;2
+3;Premier League;Anfield;Liverpool FC;Manchester City;2024-11-23;60800;2;0
+4;Premier League;Etihad Stadium;Manchester City;Arsenal FC;2025-02-15;52900;1;1
+5;Premier League;Old Trafford;Manchester United;Arsenal FC;2025-03-09;73650;1;1
+6;La Liga;Santiago Bernabeu;Real Madrid;FC Barcelona;2024-10-26;78400;0;4
+7;La Liga;Camp Nou;FC Barcelona;Atletico Madrid;2025-04-12;92300;3;1
+8;La Liga;Riyadh Air Metropolitano;Atletico Madrid;Real Madrid;2024-12-08;69800;1;1
+9;La Liga;Santiago Bernabeu;Real Madrid;Atletico Madrid;2025-03-02;77100;2;1
+10;Serie A;San Siro;AC Milan;Inter Milan;2024-09-22;75400;1;2
+11;Serie A;San Siro;Inter Milan;AC Milan;2025-02-02;75200;1;1
+12;Serie A;Allianz Stadium Turin;Juventus;AS Roma;2024-11-10;40800;1;0
+13;Serie A;Stadio Olimpico;AS Roma;SS Lazio;2025-01-19;68900;2;0
+14;Serie A;Stadio Olimpico;SS Lazio;Juventus;2025-04-13;66500;1;1
+15;Bundesliga;Allianz Arena;Bayern Munich;Borussia Dortmund;2024-11-02;75000;3;2
+16;Bundesliga;Signal Iduna Park;Borussia Dortmund;Bayern Munich;2025-03-01;81300;1;1
+17;Ligue 1;Parc des Princes;Paris Saint-Germain;Olympique de Marseille;2024-10-27;47500;3;0
+18;Ligue 1;Stade Velodrome;Olympique de Marseille;Paris Saint-Germain;2025-03-16;66800;0;2
+19;Primeira Liga;Estadio da Luz;SL Benfica;FC Porto;2024-12-01;63900;1;1
+20;Primeira Liga;Estadio Jose Alvalade;Sporting CP;SL Benfica;2025-02-09;49800;2;0
+21;Scottish Premiership;Celtic Park;Celtic FC;Rangers FC;2024-12-21;59800;3;0
+22;Scottish Premiership;Ibrox Stadium;Rangers FC;Celtic FC;2025-03-30;50100;1;2
+23;Brasileirao Serie A;Maracana;Flamengo;Fluminense;2024-08-11;64200;2;1
+24;Brasileirao Serie A;Allianz Parque;Palmeiras;Corinthians;2024-09-29;42900;0;0
+25;Brasileirao Serie A;Neo Quimica Arena;Corinthians;Palmeiras;2024-11-17;47600;1;2
+26;Liga Profesional de Futbol;La Bombonera;Boca Juniors;River Plate;2024-10-06;53800;2;2
+27;Liga Profesional de Futbol;Estadio Monumental Antonio Vespucio Liberti;River Plate;Boca Juniors;2025-03-23;82500;1;0
+28;Primera Division Uruguay;Estadio Centenario;Penarol;Nacional;2024-09-15;48700;1;1
+29;Liga BetPlay;Estadio El Campin;Millonarios;Atletico Nacional;2024-10-13;35600;2;1
+30;Liga MX;Estadio Azteca;Club America;CF Monterrey;2025-02-22;83400;3;1
+31;CONCACAF Champions Cup;Mercedes-Benz Stadium;Atlanta United;CF Monterrey;2025-03-05;68900;1;2
+32;Botola Pro;Stade Mohammed V;Raja Casablanca;Wydad Casablanca;2025-01-26;44200;1;1
+33;UEFA Champions League;Anfield;Liverpool FC;Real Madrid;2024-11-27;60900;2;0
+34;UEFA Champions League;Emirates Stadium;Arsenal FC;Real Madrid;2025-03-11;60400;3;0
+35;UEFA Champions League;Allianz Arena;Bayern Munich;Inter Milan;2025-04-08;74800;1;2
+36;UEFA Champions League;Parc des Princes;Paris Saint-Germain;Arsenal FC;2025-04-15;47600;1;0
+37;UEFA Europa League;Stadio Olimpico;AS Roma;Ajax Amsterdam;2025-03-13;67400;2;1
+38;UEFA Europa League;Rams Park;Galatasaray;Manchester United;2025-04-17;51900;1;1
+39;Copa Libertadores;Estadio Monumental Antonio Vespucio Liberti;River Plate;Penarol;2024-08-14;81900;1;0
+40;Copa Libertadores;Maracana;Flamengo;Atletico Nacional;2024-09-26;63500;2;0
+41;CAF Champions League;Stade Mohammed V;Wydad Casablanca;Kaizer Chiefs;2025-03-29;43800;2;0
+42;FA Cup;Etihad Stadium;Manchester City;Liverpool FC;2025-01-12;52700;2;1
+43;Copa del Rey;Camp Nou;FC Barcelona;Real Madrid;2025-02-26;91800;5;3
+44;Coppa Italia;San Siro;Inter Milan;Juventus;2025-04-23;74900;1;0
+45;Division Profesional Bolivia;Estadio Hernando Siles;Bolivar;The Strongest;2024-09-08;31200;2;1
+46;Division Profesional Bolivia;Estadio Hernando Siles;The Strongest;Bolivar;2025-03-16;28400;1;1
+47;Liga 1 Peru;Estadio Monumental U;Universitario;Alianza Lima;2024-10-20;62500;1;0
+48;Liga 1 Peru;Estadio Alejandro Villanueva;Alianza Lima;Universitario;2025-04-06;31800;2;2
+49;LigaPro Serie A;Estadio Rodrigo Paz Delgado;LDU Quito;Barcelona SC;2024-11-03;33900;2;0
+50;LigaPro Serie A;Estadio Monumental Banco Pichincha;Barcelona SC;LDU Quito;2025-03-23;45200;1;1
+51;Primera Division Paraguay;Estadio General Pablo Rojas;Cerro Porteno;Olimpia;2024-10-27;38700;1;0
+52;Primera Division Paraguay;Estadio Manuel Ferreira;Olimpia;Cerro Porteno;2025-04-13;19800;0;0
+53;Copa Libertadores;La Bombonera;Boca Juniors;Bolivar;2024-04-23;53200;3;0
+54;Copa Libertadores;Allianz Parque;Palmeiras;LDU Quito;2024-09-18;41800;2;0
+55;CAF Champions League;FNB Stadium;Kaizer Chiefs;Raja Casablanca;2025-02-08;89500;0;1

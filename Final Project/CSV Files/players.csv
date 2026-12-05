@@ -1,0 +1,85 @@
+﻿player_id;player_name;nationality_id;team_name;position;birth_year
+1;Bruno Fernandes;POR;Manchester United;Midfielder;1994
+2;Casemiro;BRA;Manchester United;Midfielder;1992
+3;Lisandro Martinez;ARG;Manchester United;Defender;1998
+4;Virgil van Dijk;NLD;Liverpool FC;Defender;1991
+5;Alisson Becker;BRA;Liverpool FC;Goalkeeper;1992
+6;Trent Alexander-Arnold;ENG;Liverpool FC;Defender;1998
+7;Bukayo Saka;ENG;Arsenal FC;Forward;2001
+8;Martin Odegaard;NOR;Arsenal FC;Midfielder;1998
+9;Declan Rice;ENG;Arsenal FC;Midfielder;1999
+10;William Saliba;FRA;Arsenal FC;Defender;2001
+11;Erling Haaland;NOR;Manchester City;Forward;2000
+12;Kevin De Bruyne;BEL;Manchester City;Midfielder;1991
+13;Rodri;ESP;Manchester City;Midfielder;1996
+14;Phil Foden;ENG;Manchester City;Midfielder;2000
+15;Lamine Yamal;ESP;FC Barcelona;Forward;2007
+16;Pedri;ESP;FC Barcelona;Midfielder;2002
+17;Raphinha;BRA;FC Barcelona;Forward;1996
+18;Kylian Mbappe;FRA;Real Madrid;Forward;1998
+19;Vinicius Junior;BRA;Real Madrid;Forward;2000
+20;Jude Bellingham;ENG;Real Madrid;Midfielder;2003
+21;Luka Modric;CRO;Real Madrid;Midfielder;1985
+22;Thibaut Courtois;BEL;Real Madrid;Goalkeeper;1992
+23;Antoine Griezmann;FRA;Atletico Madrid;Forward;1991
+24;Julian Alvarez;ARG;Atletico Madrid;Forward;2000
+25;Koke;ESP;Atletico Madrid;Midfielder;1992
+26;Rafael Leao;POR;AC Milan;Forward;1999
+27;Christian Pulisic;USA;AC Milan;Forward;1998
+28;Mike Maignan;FRA;AC Milan;Goalkeeper;1995
+29;Lautaro Martinez;ARG;Inter Milan;Forward;1997
+30;Nicolo Barella;ITA;Inter Milan;Midfielder;1997
+31;Hakan Calhanoglu;TUR;Inter Milan;Midfielder;1994
+32;Teun Koopmeiners;NLD;Juventus;Midfielder;1998
+33;Kenan Yildiz;TUR;Juventus;Forward;2005
+34;Paulo Dybala;ARG;AS Roma;Forward;1993
+35;Lorenzo Pellegrini;ITA;AS Roma;Midfielder;1996
+36;Mattia Zaccagni;ITA;SS Lazio;Forward;1995
+37;Harry Kane;ENG;Bayern Munich;Forward;1993
+38;Jamal Musiala;GER;Bayern Munich;Midfielder;2003
+39;Joshua Kimmich;GER;Bayern Munich;Midfielder;1995
+40;Manuel Neuer;GER;Bayern Munich;Goalkeeper;1986
+41;Julian Brandt;GER;Borussia Dortmund;Midfielder;1996
+42;Nico Schlotterbeck;GER;Borussia Dortmund;Defender;1999
+43;Ousmane Dembele;FRA;Paris Saint-Germain;Forward;1997
+44;Achraf Hakimi;MAR;Paris Saint-Germain;Defender;1998
+45;Marquinhos;BRA;Paris Saint-Germain;Defender;1994
+46;Gianluigi Donnarumma;ITA;Paris Saint-Germain;Goalkeeper;1999
+47;Mason Greenwood;ENG;Olympique de Marseille;Forward;2001
+48;Angel Di Maria;ARG;SL Benfica;Forward;1988
+49;Orkun Kokcu;TUR;SL Benfica;Midfielder;2000
+50;Samu Aghehowa;ESP;FC Porto;Forward;2004
+51;Diogo Costa;POR;FC Porto;Goalkeeper;1999
+52;Pedro Goncalves;POR;Sporting CP;Midfielder;1998
+53;Brian Brobbey;NLD;Ajax Amsterdam;Forward;2002
+54;Jorrel Hato;NLD;Ajax Amsterdam;Defender;2006
+55;Mario Stroeykens;BEL;RSC Anderlecht;Midfielder;2005
+56;Callum McGregor;SCO;Celtic FC;Midfielder;1993
+57;Daizen Maeda;JAP;Celtic FC;Forward;1997
+58;James Tavernier;ENG;Rangers FC;Defender;1991
+59;Mauro Icardi;ARG;Galatasaray;Forward;1993
+60;Lucas Torreira;URU;Galatasaray;Midfielder;1996
+61;Gabriel Barbosa;BRA;Flamengo;Forward;1996
+62;Giorgian de Arrascaeta;URU;Flamengo;Midfielder;1994
+63;Pedro;BRA;Flamengo;Forward;1997
+64;German Cano;ARG;Fluminense;Forward;1988
+65;Thiago Silva;BRA;Fluminense;Defender;1984
+66;Raphael Veiga;BRA;Palmeiras;Midfielder;1995
+67;Weverton;BRA;Palmeiras;Goalkeeper;1987
+68;Memphis Depay;NLD;Corinthians;Forward;1994
+69;Yuri Alberto;BRA;Corinthians;Forward;2001
+70;Edinson Cavani;URU;Boca Juniors;Forward;1987
+71;Miguel Merentiel;URU;Boca Juniors;Forward;1996
+72;Franco Mastantuono;ARG;River Plate;Midfielder;2007
+73;Marcos Acuna;ARG;River Plate;Defender;1991
+74;Henry Martin;MEX;Club America;Forward;1992
+75;Alvaro Fidalgo;ESP;Club America;Midfielder;1997
+76;Sergio Canales;ESP;CF Monterrey;Midfielder;1991
+77;Brooks Lennon;USA;Atlanta United;Defender;1997
+78;Marius Hoibraten;NOR;Urawa Red Diamonds;Defender;1995
+79;Hiroki Sakai;JAP;Urawa Red Diamonds;Defender;1990
+80;Anas Zniti;MAR;Raja Casablanca;Goalkeeper;1988
+81;Yahya Jabrane;MAR;Wydad Casablanca;Midfielder;1991
+82;Itumeleng Khune;ZAF;Kaizer Chiefs;Goalkeeper;1987
+83;Gustavo Gomez;PRY;Palmeiras;Defender;1993
+84;Willian Pacho;ECU;Paris Saint-Germain;Defender;2001

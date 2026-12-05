@@ -1,0 +1,44 @@
+﻿stadium_name;country_id;year_opened;capacity;description
+Old Trafford;ENG;1910;74310;Manchester United's home in Greater Manchester, nicknamed the Theatre of Dreams.
+Anfield;ENG;1884;61276;Liverpool's home, famous for the Kop stand and its pre-match atmosphere.
+Emirates Stadium;ENG;2006;60704;Arsenal's home in North London, which replaced Highbury in 2006.
+Etihad Stadium;ENG;2002;53400;Manchester City's home, originally built for the 2002 Commonwealth Games.
+Camp Nou;ESP;1957;99354;FC Barcelona's historic home and the largest stadium in Europe by capacity.
+Santiago Bernabeu;ESP;1947;81044;Real Madrid's home in central Madrid and a regular host of major finals.
+Riyadh Air Metropolitano;ESP;2017;70460;Atletico Madrid's home since 2017, in eastern Madrid.
+San Siro;ITA;1926;75817;"Shared by AC Milan and Inter; officially named Stadio Giuseppe Meazza."
+Allianz Stadium Turin;ITA;2011;41507;Juventus's home in Turin, opened in 2011.
+Stadio Olimpico;ITA;1937;70634;"Rome stadium shared by AS Roma and SS Lazio; host of the 1990 World Cup final."
+Allianz Arena;GER;2005;75024;Bayern Munich's home, known for its illuminated exterior.
+Signal Iduna Park;GER;1974;81365;Borussia Dortmund's home, famous for its giant South Stand terrace.
+Parc des Princes;FRA;1972;47929;Paris Saint-Germain's home in western Paris.
+Stade Velodrome;FRA;1937;67394;Olympique de Marseille's home, known for its loud atmosphere.
+Estadio da Luz;POR;2003;64642;SL Benfica's home in Lisbon.
+Estadio do Dragao;POR;2003;50033;FC Porto's home in northern Portugal.
+Estadio Jose Alvalade;POR;2003;50095;Sporting CP's home in Lisbon.
+Johan Cruyff Arena;NLD;1996;54990;Ajax's home in Amsterdam, named in honour of Johan Cruyff.
+Lotto Park;BEL;1917;21500;RSC Anderlecht's home in Brussels.
+Celtic Park;SCO;1892;60411;Celtic's home in Glasgow, nicknamed Paradise.
+Ibrox Stadium;SCO;1899;50817;Rangers' home in Glasgow.
+Rams Park;TUR;2011;52223;Galatasaray's home in Istanbul.
+Maracana;BRA;1950;78838;"Rio de Janeiro landmark that hosted the 1950 and 2014 World Cup finals; shared by Flamengo and Fluminense."
+Allianz Parque;BRA;2014;43713;Palmeiras' home in Sao Paulo.
+Neo Quimica Arena;BRA;2014;49205;"Corinthians' home in Sao Paulo; host of the 2014 World Cup opening match."
+La Bombonera;ARG;1940;54000;Boca Juniors' home, known for its box-like shape and steep stands.
+Estadio Monumental Antonio Vespucio Liberti;ARG;1938;83214;"River Plate's home in Buenos Aires; host of the 1978 World Cup final."
+Estadio Centenario;URU;1930;60235;"Montevideo stadium that hosted the first World Cup final in 1930; shared by Penarol and Nacional."
+Estadio El Campin;COL;1938;36343;Bogota stadium and home of Millonarios.
+Estadio Atanasio Girardot;COL;1953;44740;Medellin stadium and home of Atletico Nacional.
+Estadio Azteca;MEX;1966;87523;Mexico City stadium and the only one to host two World Cup finals (1970 and 1986).
+Estadio BBVA;MEX;2015;53500;Modern stadium in Monterrey and home of CF Monterrey.
+Mercedes-Benz Stadium;USA;2017;71000;"Atlanta venue with a retractable roof; home of Atlanta United."
+Saitama Stadium 2002;JAP;2001;63700;"Built for the 2002 World Cup; home of Urawa Red Diamonds."
+Stade Mohammed V;MAR;1955;45000;Casablanca stadium shared by Raja and Wydad.
+FNB Stadium;ZAF;1989;94736;"Johannesburg stadium that hosted the 2010 World Cup final; home of Kaizer Chiefs."
+Estadio Hernando Siles;BOL;1930;41143;"Bolivia's largest stadium in La Paz, one of the highest in the world; shared by Bolivar and The Strongest."
+Estadio Monumental U;PER;2000;80093;Peru's largest stadium in Lima and home of Universitario.
+Estadio Alejandro Villanueva;PER;1974;33938;Known as Matute, the intense home of Alianza Lima in Lima.
+Estadio Rodrigo Paz Delgado;ECU;1997;41575;Known as La Casa Blanca, home of LDU Quito at high altitude.
+Estadio Monumental Banco Pichincha;ECU;1987;57267;Ecuador's largest stadium in Guayaquil and home of Barcelona SC.
+Estadio General Pablo Rojas;PRY;1970;45000;Known as La Olla, home of Cerro Porteno in Asuncion.
+Estadio Manuel Ferreira;PRY;1965;22000;"Home of Club Olimpia in Asuncion; renamed after Osvaldo Dominguez Dibb in 2024."
